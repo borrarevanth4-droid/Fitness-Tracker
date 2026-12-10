@@ -1,7 +1,7 @@
 {
-  "name": "antigravity",
+  "name": "fitness-tracker",
   "version": "1.0.0",
-  "description": "AntiGravity Physics Platform",
+  "description": "AI workout and diet planner",
   "scripts": {
     "dev": "pnpm --parallel --filter frontend --filter backend dev",
     "build": "pnpm --filter backend build && pnpm --filter frontend build",
